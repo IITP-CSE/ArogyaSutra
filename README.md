@@ -7,7 +7,9 @@
 [![HuggingFace](https://img.shields.io/badge/🤗_Models_&_Datasets-yellow?style=flat-square)](https://huggingface.co/collections/iit-patna-cse-ai/arogyasutra)
 [![Paper](https://img.shields.io/badge/📃_Paper-Arxiv)](https://arxiv.org/abs/2606.13572)
 [![Project Page](https://img.shields.io/badge/🌐_Project_Page-iitp--cse.github.io-green?style=flat-square)](https://iitp-cse.github.io/ArogyaSutra/)
-[![IJCAI 2026](https://img.shields.io/badge/IJCAI-2026-blue?style=flat-square)](https://2026.ijcai.org/)
+[![IJCAI 2026](https://img.shields.io/badge/IJCAI-2026-blue?style=flat-square)](https://doi.org/10.24963/ijcai.2026/799)
+[![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-lightgrey?style=flat-square)](LICENSE)
+[![Data License: CC BY-NC-SA 4.0](https://img.shields.io/badge/Data_License-CC_BY--NC--SA_4.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 </div>
 
@@ -176,15 +178,28 @@ bash test.sh
 
 ---
 
+## License
+
+- **Code:** The source code written for this project is released under the [MIT License](LICENSE). Third-party components included in this repository (e.g. `tools/Depth-Anything-V2/`, `tools/LLMDet/`, `verl/`) remain under their own original licenses; see the license files in those folders. Downloaded model checkpoints are governed by their respective model licenses.
+- **Dataset (ArogyaBodha):** Released under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/) license, for non-commercial research and educational use only. ArogyaBodha is derived from third-party resources (MedXpertQA, MedTrinity-25M, MedPix-2.0, MAMA-MIA, BraTS 2024, PMC-VQA, GMAI-MMBench, and NEET-PG/FMGE examination questions). Users must also comply with the original licenses and terms of use of these sources.
+
+This work is intended for research only and must not be used for clinical diagnosis or treatment decisions.
+
+---
+
 ## Citation
+
+If you use this code or dataset, please cite:
 
 ```bibtex
 @inproceedings{halder2026arogyasutra,
   title     = {ArogyaSutra: A Multi-Agent Framework for Multimodal Medical Reasoning in Indic Languages},
   author    = {Halder, Tanmoy Kanti and Ghosh, Akash and Baidya, Subhadip and Roy, Arijit and Saha, Sriparna},
-  booktitle = {Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence (IJCAI)},
+  booktitle = {Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence, {IJCAI-26}},
+  pages     = {7183--7191},
   year      = {2026},
-  url       = {https://github.com/IITP-CSE/ArogyaSutra}
+  doi       = {10.24963/ijcai.2026/799},
+  url       = {https://doi.org/10.24963/ijcai.2026/799}
 }
 ```
 
